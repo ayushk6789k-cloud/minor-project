@@ -1,0 +1,6 @@
+{
+  "name": "Craftora",
+  "description": "Every Creation Has a Story — Digital marketplace for Indian handcrafted accessories with Cash on Delivery checkout, Customer, Seller, and Admin workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
